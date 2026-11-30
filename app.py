@@ -223,7 +223,7 @@ for column, (label, value, colour) in zip(cards, [
     ("Green", counts.get("GREEN", 0), theme.RAG_COLOURS["GREEN"]),
     ("Amber", counts.get("AMBER", 0), theme.RAG_COLOURS["AMBER"]),
     ("Red", counts.get("RED", 0), theme.RAG_COLOURS["RED"]),
-    ("Matches to confirm", summary["needs_check"], theme.CLAY),
+    ("Matches to confirm", summary["needs_check"], theme.CAUTION),
 ]):
     column.markdown(theme.stat_card(label, value, colour), unsafe_allow_html=True)
 st.write("")
